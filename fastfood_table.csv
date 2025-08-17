@@ -1,0 +1,10 @@
+name,price,variant_name,variant_price,full_name,full_price
+sandwich,16.00,butter,5.00,"sandwich - butter",21.00
+dosa,20.00,butter,5.00,"dosa - butter",25.00
+"vada pav",10.00,butter,5.00,"vada pav - butter",15.00
+sandwich,16.00,cheese,10.00,"sandwich - cheese",26.00
+dosa,20.00,cheese,10.00,"dosa - cheese",30.00
+"vada pav",10.00,cheese,10.00,"vada pav - cheese",20.00
+sandwich,16.00,plain,0.00,"sandwich - plain",16.00
+dosa,20.00,plain,0.00,"dosa - plain",20.00
+"vada pav",10.00,plain,0.00,"vada pav - plain",10.00
